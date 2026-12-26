@@ -66,8 +66,8 @@ describe("parseRepoInput", () => {
 
   it("accepts SSH clone addresses", () => {
     expect(parseRepoInput("git@github.com:facebook/react.git")).toEqual({
-        owner: "facebook",
-        repo: "react"
-    })
-  })
+      owner: "facebook",
+      repo: "react",
+    });
+  });
 });
