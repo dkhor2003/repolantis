@@ -14,7 +14,7 @@ export function App() {
 
   return (
     <div className="relative h-full">
-      <CityScene buildings={buildings} selectedId={selectedId} onSelect={setSelectedId}/>
+      <CityScene buildings={buildings} selectedId={selectedId} onSelect={setSelectedId} />
 
       <header className="absolute top-16 left-4 rounded-xl bg-white/90 px-4 py-3 text-slate-900 shadow-lg">
         <h1 className="text-lg font-bold">RepoLantis</h1>
@@ -26,8 +26,8 @@ export function App() {
               key={option}
               type="button"
               onClick={() => {
-                setCount(option)
-                setSelectedId(null)
+                setCount(option);
+                setSelectedId(null);
               }}
               aria-pressed={option === count}
               className={`rounded px-2 py-1 text-xs ${option === count ? "bg-slate-900 text-white" : "bg-slate-200 hover:bg-slate-300"}`}
