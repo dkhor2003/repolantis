@@ -2,7 +2,7 @@
 
 Explore any Git repository as a floating 3D city: folders become districts, files become buildings.
 
-> Work in progress. Built in public, one sprint at a time.
+> Work in progress...
 
 ## Develop
 
