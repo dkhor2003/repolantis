@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { CityScene } from "./spike/CityScene";
 import { createFakeCity } from "./spike/fake-city";
 import { InfoPanel } from "./spike/InfoPanel";
 
@@ -13,11 +14,28 @@ export function App() {
 
   return (
     <div className="relative h-full">
-      <div className="h-full"></div>
+      <CityScene buildings={buildings} selectedId={selectedId} onSelect={setSelectedId}/>
 
       <header className="absolute top-16 left-4 rounded-xl bg-white/90 px-4 py-3 text-slate-900 shadow-lg">
         <h1 className="text-lg font-bold">RepoLantis</h1>
         <p className="text-xs text-slate-500">Instancing spike</p>
+        <fieldset className="mt-2 flex gap-1">
+          <legend className="sr-only">Number of buildings</legend>
+          {COUNTS.map((option) => (
+            <button
+              key={option}
+              type="button"
+              onClick={() => {
+                setCount(option)
+                setSelectedId(null)
+              }}
+              aria-pressed={option === count}
+              className={`rounded px-2 py-1 text-xs ${option === count ? "bg-slate-900 text-white" : "bg-slate-200 hover:bg-slate-300"}`}
+            >
+              {option.toLocaleString()}
+            </button>
+          ))}
+        </fieldset>
       </header>
 
       {selected !== null && <InfoPanel building={selected} onClose={() => setSelectedId(null)} />}
