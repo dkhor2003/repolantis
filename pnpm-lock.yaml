@@ -248,6 +248,10 @@ importers:
         version: 4.6.7
 
   packages/github-source:
+    dependencies:
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
     devDependencies:
       yaml:
         specifier: 2.9.1
@@ -2606,6 +2610,7 @@ snapshots:
       magic-string: 1.5.3
     optionalDependencies:
       vite: 8.4.3(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)
+    optional: true
 
   '@vitest/spy@5.1.2': {}
 
@@ -3236,6 +3241,7 @@ snapshots:
       '@types/node': 26.6.12
     transitivePeerDependencies:
       - msw
+    optional: true
 
   web-streams-polyfill@4.0.0-beta.3: {}
 
